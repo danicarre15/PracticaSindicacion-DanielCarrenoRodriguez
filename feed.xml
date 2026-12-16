@@ -1,0 +1,24 @@
+?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>DAW - Lenguajes de Marcas</title>
+    <link>https://danielcarrenorodriguez.github.io/PracticaSindicacion-DanielCarrenoRodriguez/</link>
+    <description>Blog sobre desarrollo web, HTML, XML y novedades de las tecnologías web en 1.º DAW.</description>
+
+    <item>
+      <title>HTML y su importancia en la creación de páginas web</title>
+      <link>https://developer.mozilla.org/es/docs/Web/HTML</link>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Información sobre HTML, sus etiquetas y cómo se utiliza para crear y organizar el contenido de una página web.</description>
+      <guid>https://developer.mozilla.org/es/docs/Web/HTML</guid>
+    </item>
+
+    <item>
+      <title>XML: un lenguaje para organizar e intercambiar información</title>
+      <link>https://developer.mozilla.org/es/docs/Web/XML/XML_introduction</link>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0100</pubDate>
+      <description>Explicación sobre el lenguaje XML y su utilidad para almacenar y compartir información de forma organizada.</description>
+      <guid>https://developer.mozilla.org/es/docs/Web/XML/XML_introduction</guid>
+    </item>
+  </channel>
+</rss>
