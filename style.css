@@ -1,0 +1,45 @@
+body {
+font-family: system-ui, -apple-system, sans-serif;
+max-width: 760px;
+margin: 40px auto;
+padding: 0 20px;
+ line-height: 1.6;
+ color: #1f2937;
+}
+
+header {
+border-bottom: 2px solid #e5e7eb;
+padding-bottom: 16px;
+margin-bottom: 24px;
+}
+
+.rss-btn {
+    display: inline-flex;
+align-items: center;
+gap: 8px;
+ background: #f97316;
+ color: #fff;
+text-decoration: none;
+ padding: 10px 16px;
+ border-radius: 6px;
+ font-weight: 600;
+}
+
+.rss-btn:hover {
+background: #ea580c;
+}
+
+article {
+border: 1px solid #e5e7eb;
+border-radius: 8px;
+padding: 16px;
+margin-bottom: 16px;
+}
+
+article h3 {
+margin: 0 0 6px;
+}
+
+small {
+color: #6b7280;
+}
